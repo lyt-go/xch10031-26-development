@@ -18,6 +18,7 @@ MODULE_LABELS = {
     "patrol_team": "巡护队伍",
     "fireline_build": "隔离带开设",
     "equipment_use": "装备使用",
+    "equipment_backorder": "缺件领用",
     "aerial_patrol": "航空巡护",
     "burn_area": "过火评估",
     "rehab_plan": "灾后恢复",
@@ -39,8 +40,8 @@ LINK_CHAINS = {
         "steps": ["watchtower_reg", "duty_watch", "fire_report"],
     },
     "扑救链路": {
-        "desc": "火情报告 → 扑救调度 → 巡护队伍 → 隔离带开设 → 装备使用",
-        "steps": ["fire_report", "dispatch_order", "patrol_team", "fireline_build", "equipment_use"],
+        "desc": "火情报告 → 扑救调度 → 巡护队伍 → 隔离带开设 → 装备使用 → 缺件领用",
+        "steps": ["fire_report", "dispatch_order", "patrol_team", "fireline_build", "equipment_use", "equipment_backorder"],
     },
     "航空链路": {
         "desc": "航空巡护 → 火情报告 → 扑救调度",

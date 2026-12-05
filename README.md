@@ -58,6 +58,7 @@ npm run dev
 | 扑救调度 | `dispatch_order` | 调度指令 | 关联火情、调度队伍、调度人数 |
 | 隔离带开设 | `fireline_build` | 开设记录 | 关联火情、开设位置、隔离带宽度 |
 | 装备使用 | `equipment_use` | 装备档案 | 装备名称、装备类型、存放地点 |
+| 缺件领用 | `equipment_backorder` | 缺件单/工段领用凭条 | 工段、工具种类、请求数量、凭条编号 |
 | 航空巡护 | `aerial_patrol` | 飞行任务 | 任务编号、巡护区域、飞行路线 |
 | 禁火令发布 | `fireban_issue` | 禁火令 | 令号、发布区域、禁止行为 |
 | 培训演练 | `training_exercise` | 演练记录 | 演练名称、演练类型、参与单位 |
